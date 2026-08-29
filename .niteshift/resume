@@ -1,0 +1,13 @@
+#!/bin/bash
+set -e
+
+echo "Resuming RikkaHub development environment..."
+
+# Ensure dependencies are up to date
+if command -v bun &> /dev/null; then
+    bun install --frozen-lockfile || bun install
+elif command -v npm &> /dev/null; then
+    npm install
+fi
+
+echo "Resume complete!"

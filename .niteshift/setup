@@ -1,0 +1,21 @@
+#!/bin/bash
+set -e
+
+echo "Setting up RikkaHub development environment..."
+
+# Install dependencies
+if command -v bun &> /dev/null; then
+    echo "Installing Node dependencies with bun..."
+    bun install
+elif command -v npm &> /dev/null; then
+    echo "Installing Node dependencies with npm..."
+    npm install
+fi
+
+# Check for Java/Gradle
+if ! command -v gradle &> /dev/null && ! [ -f "./gradlew" ]; then
+    echo "Gradle not found. Installing Java and Gradle tools..."
+    apt-get update && apt-get install -y openjdk-17-jdk gradle 2>/dev/null || true
+fi
+
+echo "Setup complete!"
