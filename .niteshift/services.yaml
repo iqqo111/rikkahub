@@ -1,0 +1,5 @@
+# RikkaHub services configuration
+# This project is primarily an Android app, so services are minimal
+
+# Optional: Add development services if needed
+# Example: for web-ui or documentation servers

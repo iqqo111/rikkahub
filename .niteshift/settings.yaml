@@ -1,0 +1,5 @@
+# RikkaHub - Android LLM Chat Client
+# Niteshift configuration for development environment
+
+niteshift: 1
+name: rikkahub
